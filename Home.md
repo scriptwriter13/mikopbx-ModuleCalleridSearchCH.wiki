@@ -1,10 +1,10 @@
 # 🌐 Welcome to ModuleCalleridSearchCH Wiki
 
-Please select your preferred language / Bitte wählen Sie Ihre Sprache / Пожалуйста, выберите язык:
+Please select your preferred language / Veuillez choisir votre langue / Si prega di scegliere la lingua / Bitte wählen Sie Ihre Sprache / Пожалуйста, выберите язык:
 
 ---
 
-### <div align="center"> [🇩🇪 Deutsch (German)](Home-DE) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [🇬🇧 English](Home-EN) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [🇷🇺 Русский (Russian)](Home-RU) </div>
+### <div align="center"> [🇩🇪 Deutsch](Home-DE) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [🇫🇷 Français](Home-FR) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [🇮🇹 Italiano](Home-IT) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [🇬🇧 English](Home-EN) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [🇷🇺 Русский](Home-RU) </div>
 
 ---
 
