@@ -11,5 +11,5 @@ Please select your preferred language / Veuillez choisir votre langue / Si prega
 <br>
 
 <p align="center">
-  <b>ModuleCalleridSearchCH</b> for MikoPBX — Advanced CallerID search, transliteration, and call center management.
+  <b>ModuleCalleridSearchCH</b> for <a href="https://mikopbx.com" target="_blank">MikoPBX</a> — Advanced CallerID search, transliteration, and call center management.
 </p>
