@@ -1,9 +1,14 @@
-* **Navigation (DE)**
-  * [Startseite](Home)
-  * [Kodierungs-Modi](Encoding-Modes)
-  * [Ansagen](Callcenter-Ansagen)
+* **🇩🇪 Deutsch**
+  * [Startseite (DE)](Home-DE)
+  * [Kodierungs-Modi (DE)](Encoding-Modes-DE)
+  * [Ansagen (DE)](Callcenter-Ansagen-DE)
 
-* **Navigation (EN)**
+* **🇬🇧 English**
   * [Home (EN)](Home-EN)
   * [Encoding Modes (EN)](Encoding-Modes-EN)
   * [Announcements (EN)](Callcenter-Announcements-EN)
+
+* **🇷🇺 Русский**
+  * [Главная (RU)](Home-RU)
+  * [Режимы кодирования (RU)](Encoding-Modes-RU)
+  * [Объявления (RU)](Callcenter-Ansagen-RU)
